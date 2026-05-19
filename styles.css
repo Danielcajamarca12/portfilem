@@ -1,0 +1,232 @@
+/* Reset básico */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+   margin: 0;
+   font-family: 'Raleway', sans-serif;
+   background: linear-gradient(to bottom, #0da15c, #5c7886);
+   color: #000;
+   font-size: 14px;
+   line-height: 1.6;
+   overflow-x: hidden;
+   padding-top: 100px;
+   min-height: 100vh;
+   text-align: center;
+}
+
+nav {
+   display: flex;              
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+   padding: 10px 20px;
+   background: rgba(0, 230, 118, 0.12);
+   backdrop-filter: blur(12px);
+   border: 1px solid rgba(0, 230, 118, 0.25);
+   border-radius: 999px;
+   box-shadow: 0 10px 30px rgba(0, 230, 118, 0.15);
+   position: fixed;            /* fijo en pantalla */
+   top: 20px;                  /* distancia desde arriba */
+   left: 50%;                  /* centrado horizontal */
+   transform: translateX(-50%);
+   z-index: 1000;
+}
+
+nav ul {
+   display: flex;
+   justify-content: center;
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   gap: 20px;
+}
+
+nav a {
+   color: black;
+   text-decoration: none;
+   font-weight: 600;
+   padding: 8px 12px;
+   transition: color 0.3s ease;
+}
+
+nav a:hover {
+   color: #041b57;
+}
+
+
+#home span{
+    color:#ffffff;
+}
+/* SECCIONES */
+section {
+   margin: 50px auto;
+   max-width: 900px;
+   text-align: center;
+}
+
+/* ABOUT: imagen al lado del texto */
+.about-container {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 30px;
+}
+
+.hero-image img {
+   max-width: 220px;
+   border-radius: 50%;
+   object-fit: cover;
+}
+
+.about-text {
+   max-width: 600px;
+   text-align: left;
+}
+
+/* BOTONES */
+.button {
+   color: rgb(65, 72, 141);
+   padding: 8px 15px;
+   border: 2px solid #041b57;
+   background: transparent;
+   cursor: pointer;
+   border-radius: 6px;
+   transition: all 0.3s ease;
+}
+
+.button:hover {
+   background: #041b57;
+   color: #fff;
+}
+
+/* FOOTER */
+.footer {
+   background-color: rgb(65, 72, 141);
+   color: #fff;
+   height: 200px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%;
+   text-align: center;
+}
+
+/* ICONOS */
+.fa-brands, .fa-solid {
+   font-size: 40px;
+   color: black;
+   margin: 0 10px;
+   transition: color 0.3s ease;
+}
+
+.fa-brands:hover, .fa-solid:hover {
+   color: #041b57;
+}
+
+/* SIDEBAR (solo PC) */
+.sidebar {
+   position: fixed;
+   right: 0;
+   top: 0;
+   width: 60px;
+   height: 100%;
+   background-color: rgba(0, 230, 118, 0.25);
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+
+.sidebar ul {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+}
+
+.sidebar li {
+   color: beige;
+   font-size: 1.2em;
+   margin: 15px 0;
+   cursor: pointer;
+   text-align: center;
+   transition: color 0.3s ease;
+   text-decoration: none;
+}
+.sidebar li a {
+    text-decoration: none;
+}
+
+.sidebar li:hover {
+   color: #e0e0e0;
+}
+
+/* INDICADOR */
+.indicator {
+   position: absolute;
+   width: 4px;
+   height: 45px;
+   left: -1px;
+   background: #00bfff;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+   body {
+      padding-top: 80px;
+   }
+
+   .hero {
+      text-align: center;
+      padding: 20px;
+   }
+
+   .hero h1 {
+      font-size: 2em;
+      color: #00e676;
+   }
+
+   .hero h2 {
+      font-size: 1.2em;
+      color: #fafafa;
+   }
+
+   .sidebar {
+      display: none; /* Ocultar sidebar en móviles */
+   }
+
+   .about-container {
+      flex-direction: column; /* apila imagen y texto */
+      text-align: center;
+   }
+
+   .about-text {
+      text-align: center;
+   }
+}
+
+@media screen and (min-width: 1024px) {
+   .hero {
+      padding: 50px;
+   }
+
+   .hero h1 {
+      font-size: 4em;
+   }
+
+   .hero h2 {
+      font-size: 2em;
+   }
+
+   .button {
+      font-size: 1.2em;
+      padding: 15px 30px;
+   }
+}
